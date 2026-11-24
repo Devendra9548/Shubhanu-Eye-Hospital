@@ -117,6 +117,18 @@ class frontendController extends Controller
         $gseo = GlobalSeo::find(1);
         return view('front.gallery', ['pageseo'=>$pageseo,'gseo'=>$gseo,'homepageseo'=>$homepageseo]);
     }
+    function ourCenterBageshwar(){
+        $pageseo = PageSeo::where('pagename', 'our-center-bageshwar')->get();
+        $homepageseo = PageSeo::where('pagename', 'our-center-bageshwar')->get();
+        $gseo = GlobalSeo::find(1);
+        return view('front.our-center-bageshwar', ['pageseo'=>$pageseo,'gseo'=>$gseo,'homepageseo'=>$homepageseo]);
+    }
+    function ourCenterAlmora(){
+        $pageseo = PageSeo::where('pagename', 'our-center-almora')->get();
+        $homepageseo = PageSeo::where('pagename', 'our-center-almora')->get();
+        $gseo = GlobalSeo::find(1);
+        return view('front.our-center-almora', ['pageseo'=>$pageseo,'gseo'=>$gseo,'homepageseo'=>$homepageseo]);
+    }
 
     function thankyou(){
         $pageseo = PageSeo::where('pagename', 'thank-you')->get();

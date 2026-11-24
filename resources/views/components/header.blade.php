@@ -85,7 +85,17 @@
                                     </ul>
                                 </div>
                             </li>
-                            <li><a href="{{route('gallery')}}" class="{{ request()->routeIs('gallery') ? 'active' : '' }}">Gallery</a></li>
+                            <li class="p-menu p-menu-center" id="pmenu"><a href="javascript:void(0)"
+                                    class="menu-toggle">Our Centers
+                                    <i id="uparrow" class="fa-solid fa-chevron-down darrow"
+                                        style="font-size:12px"></i></a>
+                                <div class="submenu sub-p-1" id="submenu">
+                                    <ul class="m-0 p-0" style="list-style:none">
+                                        <li><a href="{{ route('ourCenterAlmora') }}">Almora</a></li>
+                                        <li><a href="{{ route('ourCenterBageshwar') }}">Bageshwa</a></li>
+                                    </ul>
+                                </div>
+                            </li>
                             <li><a href="{{route('doctors')}}" class="">Our Doctors</a></li>
                             <li><a href="{{route('contact')}}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact Us</a></li>
                             <li class="mb-book-an-appointment"><a href="javascript:void(0)" id="showBookAppointment" class="globalbtn showBookAppointment"><i class="fa-regular fa-calendar-days me-2"></i> Book an Appointment</a></li>

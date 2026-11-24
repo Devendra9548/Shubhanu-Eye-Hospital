@@ -29,6 +29,7 @@
             <div class="col-lg-4 col-md-12 footer-box text-center">
                 <h2>INFORMATION</h2>
                 <ul>
+                    <li><a href="{{route('gallery')}}">Gallery</a></li>
                     <li><a href="{{route('blogs')}}">Blog</a></li>
                     <li><a href="{{route('career')}}">Career</a></li>
                     <li><a href="{{route('termsConditions')}}">Terms & Conditions</a></li>

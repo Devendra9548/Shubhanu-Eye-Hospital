@@ -241,11 +241,10 @@
     </svg>
 </div>
 
-{{-- FIX: Naya preloader script - div ke turant baad. sessionStorage hata diya, ab har load par dikhega. --}}
 <script>
 (function () {
-  var MIN_MS = 1600;   // kam se kam itni der dikhega (animation poori hone ke liye)
-  var MAX_MS = 8000;   // isse zyada kabhi nahi rukega
+  var MIN_MS = 1600; 
+  var MAX_MS = 8000; 
   var el = document.getElementById('sp');
   if (!el) return;
 

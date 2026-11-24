@@ -950,7 +950,6 @@ $others = array_values(array_filter($doctors, fn($d) => !$d['featured']));
 
 <div class="dr-page">
 
-    {{-- ================= HERO ================= --}}
     <section class="dr-hero">
         <span class="dr-blob b1"></span>
         <span class="dr-blob b2"></span>
@@ -984,7 +983,6 @@ $others = array_values(array_filter($doctors, fn($d) => !$d['featured']));
         </div>
     </section>
 
-    {{-- ================= FEATURED DOCTORS ================= --}}
     <section class="dr-section">
         <div class="container">
             <div class="text-center mb-5 dr-reveal">
@@ -1026,7 +1024,6 @@ $others = array_values(array_filter($doctors, fn($d) => !$d['featured']));
         </div>
     </section>
 
-    {{-- ================= OTHER DOCTORS ================= --}}
     <section class="dr-section" style="padding-top:20px">
         <div class="container">
             <div class="text-center dr-reveal">
@@ -1082,7 +1079,6 @@ $others = array_values(array_filter($doctors, fn($d) => !$d['featured']));
         </div>
     </section>
 
-    {{-- ================= MODAL ================= --}}
     <div class="dr-modal" id="drModal" aria-hidden="true" role="dialog">
         <div class="dr-modal-box">
             <button type="button" class="dr-modal-close" id="drClose" aria-label="Close"><i

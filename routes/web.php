@@ -22,6 +22,8 @@ Route::post('career', [frontendController::class, 'submitcareer']);
 Route::post('booking', [frontendController::class, 'SubmitBooking']);
 Route::post('submit-form', [frontendController::class, 'SubmitContact']);
 Route::get('gallery', [frontendController::class, 'gallery'])->name('gallery');
+Route::get('our-centers/bageshwar', [frontendController::class, 'ourCenterBageshwar'])->name('ourCenterBageshwar');
+Route::get('our-centers/almora', [frontendController::class, 'ourCenterAlmora'])->name('ourCenterAlmora');
 Route::get('case-studies', [frontendController::class, 'casestudies'])->name('casestudies');
 Route::get('privacy-policy', [frontendController::class, 'privacypolicy'])->name('privacypolicy');
 Route::get('doctors', [frontendController::class, 'doctors'])->name('doctors');
