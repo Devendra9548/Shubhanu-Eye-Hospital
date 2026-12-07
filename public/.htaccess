@@ -5,6 +5,13 @@
 
     RewriteEngine On
     
+    RewriteRule ^delhi-air-pollution-eye-health/?$ https://shubhanueyehospital.com/blog/delhi-air-pollution-eye-health [R=301,L] [R=301,L]
+    RewriteRule ^sample-page/?$ https://shubhanueyehospital.com [R=301,L] [R=301,L]
+    RewriteRule ^usc-researchers-exploring-new-vision-for-the-treatment-of-neurodegenerative-diseases/?$ https://shubhanueyehospital.com [R=301,L] [R=301,L]
+    RewriteRule ^centers/bageshwar/?$ https://shubhanueyehospital.com/our-centers/bageshwar [R=301,L] [R=301,L]
+    RewriteRule ^centers/almora/?$ https://shubhanueyehospital.com/our-centers/almora [R=301,L] [R=301,L]
+    RewriteRule ^haldwani-kumaon-air-pollution-eye-health/?$ https://shubhanueyehospital.com/blog/haldwani-kumaon-air-pollution-eye-health [R=301,L] [R=301,L]
+    
     RewriteRule ^ocular-emergencies/?$ https://shubhanueyehospital.com/ [R=301,L] [R=301,L]
     RewriteRule ^about-our-clinic/?$ https://shubhanueyehospital.com/ [R=301, L]
     RewriteRule ^dr-bhanu-p-s-pangtey-2/?$ https://shubhanueyehospital.com/doctors/dr-bhanu-pratap-singh-pangte [R=301,L]

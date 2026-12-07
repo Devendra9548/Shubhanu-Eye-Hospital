@@ -92,7 +92,7 @@
                                 <div class="submenu sub-p-1" id="submenu">
                                     <ul class="m-0 p-0" style="list-style:none">
                                         <li><a href="{{ route('ourCenterAlmora') }}">Almora</a></li>
-                                        <li><a href="{{ route('ourCenterBageshwar') }}">Bageshwa</a></li>
+                                        <li><a href="{{ route('ourCenterBageshwar') }}">Bageshwar</a></li>
                                     </ul>
                                 </div>
                             </li>

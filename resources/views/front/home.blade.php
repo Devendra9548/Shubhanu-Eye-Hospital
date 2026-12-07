@@ -353,7 +353,7 @@ $services=[
         "points" => ["Eyelid Surgery", "Watering Eye Treatment", "Orbital Surgery"]
     ],
     [
-        "img" => "/assets/front/imgs/1/7.webp",
+        "img" => "/assets/front/imgs/1/Cornea-Care.jpeg",
         "title" => "Specialized Care",
         "name" => "Cornea Care",
         "para" => "Specialized diagnosis and treatment for corneal diseases and disorders.",
@@ -367,14 +367,14 @@ $services=[
         "points" => ["Glaucoma Diagnosis", "Laser Treatment", "Glaucoma Surgery"]
     ],
     [
-        "img" => "/assets/front/imgs/1/8.webp",
+        "img" => "/assets/front/imgs/1/Squint-Care.jpeg",
         "title" => "Specialized Care",
         "name" => "Squint Care",
         "para" => "Expert evaluation and treatment for eye alignment problems in children and adults.",
         "points" => ["Squint Evaluation", "Amblyopia Management", "Squint Surgery"]
     ],
     [
-        "img" => "/assets/front/imgs/1/9.webp",
+        "img" => "/assets/front/imgs/1/Eye-Trauma-and-Emergency.jpeg",
         "title" => "Specialized Care",
         "name" => "Eye Trauma & Emergency",
         "para" => "Prompt and specialized care for urgent eye conditions and injuries.",

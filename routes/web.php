@@ -48,6 +48,8 @@ Route::get('/sitemap.xml', function () {
         ['/career',              '0.8000'],
         ['/terms-and-conditions','0.8000'],
         ['/privacy-policy',      '0.8000'],
+        ['/our-centers/bageshwar',      '0.8000'],
+        ['/our-centers/almora',      '0.8000'],
     ];
 
     $xml  = '<' . '?xml version="1.0" encoding="UTF-8"?' . '>' . "\n\n";
