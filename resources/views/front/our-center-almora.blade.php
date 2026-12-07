@@ -5,62 +5,60 @@
         'type'    => 'Eye Care Center',
         'tagline' => 'Specialist eye care, closer to home',
         'intro'   => 'Our Almora center brings the expertise of Shubhanu Eye Hospital to the heart of the hills, so you no longer need to travel far for a trusted eye check-up, diagnosis and follow-up.',
-        'image'   => '/assets/front/imgs/gallery/12.jpg',       
-        'image2'  => '/assets/front/imgs/gallery/11.jpg',     
-        'gallery' => [                                                  
-            '/assets/front/imgs/gallery/1.jpg',
-            '/assets/front/imgs/gallery/3.jpg',
-            '/assets/front/imgs/gallery/4.jpg',
-            '/assets/front/imgs/gallery/5.jpg',
-            '/assets/front/imgs/gallery/8.jpg',
-            '/assets/front/imgs/gallery/7.jpg',
+        'image'   => '/assets/front/imgs/almora/1.jpeg',
+        'image2'  => '/assets/front/imgs/almora/8.jpeg',
+        'gallery' => [
+            '/assets/front/imgs/almora/1.jpeg',
+            '/assets/front/imgs/almora/2.jpeg',
+            '/assets/front/imgs/almora/3.jpeg',
+            '/assets/front/imgs/almora/4.jpeg',
+            '/assets/front/imgs/almora/5.jpeg',
+            '/assets/front/imgs/almora/6.jpeg',
+            '/assets/front/imgs/almora/7.jpeg',
+            '/assets/front/imgs/almora/8.jpeg',
         ],
-        'address' => 'Add full address here, Almora, Uttarakhand',   
-        'phone'   => '+91 90689 91180',                                 
+        'address' => 'Link Road, Taxi Stand, In front of Shani Dev Mandir, Kholta, Almora, Uttarakhand',
+        'phone'   => '+91 99977 82961',
         'email'   => 'shubhanueyehospital@gmail.com',
         'timings' => [
-            ['Monday – Saturday', '10:00 AM – 04:00 PM'],               
-            ['Sunday', 'Closed'],                                       
+            ['Monday - Saturday', '10:00 AM - 04:00 PM'],
+            ['Sunday', '10:00 AM - 2:00 PM (Half day)'],
         ],
-        'map'     => 'https://www.google.com/maps?q=Shubhanu+Eye+Hospital+Almora&output=embed', 
-        'areas'   => ['Almora', 'Garur', 'Kapkot', 'Kanda', 'Baijnath', 'Kausani'],             
+        'map'     => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3469.154091977281!2d79.6585143!3d29.599206499999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39a0b73db8a85299%3A0x41f8fb443e0eedca!2sShubhanu%20Eye%20Hospital%20%7C%20Almora!5e0!3m2!1sen!2sin!4v1796665316749!5m2!1sen!2sin',
+        'areas'   => ['Link Road', 'Taxi Stand', 'In front of Shani Dev Mandir', 'Kholta', 'Almora', 'Uttarakhand'],
         'conditions' => ['Cataract', 'Glaucoma', 'Diabetic Retinopathy', 'Dry Eye', 'Squint', 'Refractive Errors', 'Pediatric Eye Care', 'Retina Care'],
-        'services' => [                                               
+        'services' => [
             ['fa-eye', 'Comprehensive Eye Exam', 'Complete vision and eye health check-up for all ages.'],
-            ['fa-circle-half-stroke', 'Cataract Screening', 'Early detection and surgery planning, with surgery at our main hospital.'],
+            ['fa-circle-half-stroke', 'Cataract Surgery & Screening', 'Early detection, surgery planning and treatment by experienced eye surgeons.'],
             ['fa-droplet', 'Diabetic Eye Screening', 'Retina checks to catch diabetic changes before they affect vision.'],
+            ['fa-eye-low-vision', 'Refraction (Eye Power Check)', 'Accurate eye power measurement for clear, comfortable vision.'],
             ['fa-bullseye', 'Glaucoma Screening', 'Eye pressure and optic nerve evaluation against silent vision loss.'],
-            ['fa-child-reaching', 'Pediatric Eye Care', 'Gentle, child-friendly vision tests and squint evaluation.'],
             ['fa-glasses', 'Spectacles & Eyewear', 'Accurate prescriptions with a wide selection of frames and lenses.'],
+            ['fa-child-reaching', 'Pediatric Eye Care', 'Gentle, child-friendly vision tests and squint evaluation.'],
         ],
-        'doctors' => [                                                  
+        'doctors' => [
             [
                 'name' => 'Dr. Bhanu Pratap Singh Pangtey', 'role' => 'Chairman',
                 'quals' => 'MBBS, MS Ophthalmology, FICO, Vitreo-Retina Fellowship',
                 'speciality' => 'Vitreo-Retina', 'exp' => '15+',
                 'img' => '/assets/front/imgs/doctors/dr-bhanu-pratap-singh-pangtey.webp',
-                'days' => ['Mon', 'Thu'], 'time' => '10 AM – 2 PM',
+                'days' => ['Mon', 'Thu'], 'time' => '10 AM - 2 PM',
             ],
             [
                 'name' => 'Dr. Shubha Raguram Pangtey', 'role' => 'Chairman',
                 'quals' => 'MBBS, MS Ophthalmology, Fellowship in Orbit & Oculoplasty',
                 'speciality' => 'Oculoplasty & Pediatric Ophthalmology', 'exp' => '15+',
                 'img' => '/assets/front/imgs/doctors/dr-shubha-raguram-pangtey.webp',
-                'days' => ['Mon', 'Wed'], 'time' => '10 AM – 2 PM',
+                'days' => ['Mon', 'Wed'], 'time' => '10 AM - 2 PM',
             ],
             [
-                'name' => 'Dr. Shagun Sood', 'role' => 'Consultant',
-                'quals' => 'MBBS, MS Ophthalmology, DNB, FICO',
-                'speciality' => 'Cataract, Squint & Pediatric Eye Care', 'exp' => '10+',
-                'img' => '/assets/front/imgs/doctors/dr-shagun-sood.webp',
-                'days' => ['Mon', 'Tue', 'Fri'], 'time' => '11 AM – 3 PM',
+                // TODO: client se qualifications, experience, photo aur visiting days/time confirm karke bharein.
+                'name' => 'Dr. Jeevan Singh Mapwal', 'role' => 'Eye Surgeon',
+                'quals' => null,
+                'speciality' => 'Eye Surgery', 'exp' => null,
+                'img' => '/assets/front/imgs/doctors/dr-jeevan-singh-mapwal.webp',
+                'days' => [], 'time' => null,
             ],
-        ],
-        'why' => [
-            ['fa-user-doctor', 'Same specialists', 'The doctors you meet in Haldwani also consult here.'],
-            ['fa-microscope', 'Modern diagnostics', 'Accurate tests on site, with reports explained clearly.'],
-            ['fa-route', 'Seamless referral', 'Surgery and advanced care arranged for you at our main hospital.'],
-            ['fa-shield-heart', 'Insurance support', 'Guidance on cashless options with leading insurers.'],
         ],
         'faqs' => [
             ['Do I need an appointment before visiting the Almora center?', 'Appointments are recommended so you are seen without waiting, but walk-ins are welcome during center hours.'],
@@ -69,7 +67,6 @@
             ['What should I bring for my first visit?', 'Bring previous prescriptions, reports, current glasses and a photo ID. Diabetic patients should also bring recent sugar reports.'],
         ],
     ];
-    $week = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 @endphp
 @extends('templates.front.main')
 @section('metainfo')
@@ -156,7 +153,7 @@
             <h2 class="ct-title">Services at our <em>{{ $center['name'] }}</em> center</h2>
             <p class="ct-text">Everyday and preventive eye care, with a smooth path to advanced treatment whenever you need it.</p>
         </div>
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
             @foreach ($center['services'] as $s)
                 <div class="col-md-6 col-lg-4">
                     <article class="ct-svc">
@@ -184,19 +181,25 @@
                     <div class="ct-dcard__photo">
                         <img src="{{ $d['img'] }}" alt="{{ $d['name'] }}" loading="lazy">
                         <span class="ct-dcard__role">{{ $d['role'] }}</span>
-                        <span class="ct-dcard__exp"><strong>{{ $d['exp'] }}</strong> yrs</span>
+                        @if (!empty($d['exp']))
+                            <span class="ct-dcard__exp"><strong>{{ $d['exp'] }}</strong> yrs</span>
+                        @endif
                     </div>
                     <div class="ct-dcard__body">
-                        <small>{{ $d['quals'] }}</small>
+                        @if (!empty($d['quals']))
+                            <small>{{ $d['quals'] }}</small>
+                        @endif
                         <h3>{{ $d['name'] }}</h3>
                         <div class="ct-dcard__spec"><i class="fa-solid fa-eye"></i> {{ $d['speciality'] }}</div>
-                        <div class="ct-dcard__days">
-                            <i class="fa-solid fa-calendar-check"></i>
-                            @foreach ($d['days'] as $day)
-                                <b>{{ $day }}</b>
-                            @endforeach
-                            <span>{{ $d['time'] }}</span>
-                        </div>
+                        @if (!empty($d['days']))
+                            <div class="ct-dcard__days">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                @foreach ($d['days'] as $day)
+                                    <b>{{ $day }}</b>
+                                @endforeach
+                                <span>{{ $d['time'] }}</span>
+                            </div>
+                        @endif
                         <a href="javascript:void(0)" class="ct-dcard__btn showBookAppointment">Book with {{ explode(' ', $d['name'])[1] }} <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </article>
@@ -205,73 +208,208 @@
     </div>
 </section>
 
-@php
-    $full = ['Mon' => 'Monday', 'Tue' => 'Tuesday', 'Wed' => 'Wednesday', 'Thu' => 'Thursday', 'Fri' => 'Friday', 'Sat' => 'Saturday'];
-@endphp
-<section class="ct-week">
+<style>
+    /* ---- Almora gallery: self-contained, overrides our-center.css ---- */
+    .ct-galsec {
+        padding: 70px 0 !important;
+        margin: 0 !important;
+    }
+    .ct-galsec .ct-head {
+        margin-bottom: 36px !important;
+    }
+    .ct-galsec .ct-gallery {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        grid-auto-rows: auto !important;
+        grid-auto-flow: row !important;
+        gap: 16px !important;
+        column-count: auto !important;
+        column-gap: 16px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        align-items: stretch !important;
+        justify-content: stretch !important;
+    }
+    .ct-galsec .ct-gallery::before,
+    .ct-galsec .ct-gallery::after,
+    .ct-galsec .ct-gallery__item::before,
+    .ct-galsec .ct-gallery__item::after {
+        content: none !important;
+        display: none !important;
+    }
+    .ct-galsec .ct-gallery__item {
+        position: relative !important;
+        display: block !important;
+        grid-column: auto !important;
+        grid-row: auto !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        aspect-ratio: 4 / 3 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: hidden !important;
+        border-radius: 14px !important;
+        break-inside: auto !important;
+        transform: none !important;
+    }
+    .ct-galsec .ct-gallery__item img {
+        position: absolute !important;
+        inset: 0 !important;
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        border-radius: 0 !important;
+    }
+    .ct-galsec .ct-gallery__item { cursor: zoom-in !important; }
+
+    /* ---- Gallery lightbox (popup) ---- */
+    .ctlb {
+        position: fixed; inset: 0; z-index: 2147483000;
+        display: none; align-items: center; justify-content: center;
+        background: rgba(0, 0, 0, .88);
+        padding: 56px 64px;
+    }
+    .ctlb.is-open { display: flex; }
+    .ctlb__img {
+        max-width: 100%; max-height: 100%;
+        object-fit: contain; border-radius: 8px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, .5);
+        user-select: none; -webkit-user-drag: none;
+    }
+    .ctlb__btn {
+        position: absolute; border: 0; cursor: pointer;
+        width: 44px; height: 44px; border-radius: 50%;
+        background: rgba(255, 255, 255, .16); color: #fff;
+        font-size: 22px; line-height: 44px; text-align: center; padding: 0;
+        transition: background .2s;
+    }
+    .ctlb__btn:hover { background: rgba(255, 255, 255, .32); }
+    .ctlb__close { top: 14px; right: 14px; }
+    .ctlb__prev { left: 14px; top: 50%; transform: translateY(-50%); }
+    .ctlb__next { right: 14px; top: 50%; transform: translateY(-50%); }
+    .ctlb__count {
+        position: absolute; bottom: 16px; left: 0; right: 0;
+        text-align: center; color: #fff; font-size: 14px; opacity: .85;
+    }
+    body.ctlb-lock { overflow: hidden !important; }
+    @media (max-width: 575.98px) {
+        .ctlb { padding: 60px 8px; }
+        .ctlb__prev, .ctlb__next { top: auto; bottom: 10px; transform: none; }
+        .ctlb__prev { left: 16px; }
+        .ctlb__next { right: 16px; }
+        .ctlb__count { bottom: 22px; }
+    }
+    @media (max-width: 991.98px) {
+        .ct-galsec { padding: 50px 0 !important; }
+        .ct-galsec .ct-head { margin-bottom: 28px !important; }
+        .ct-galsec .ct-gallery {
+            grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+            gap: 12px !important;
+        }
+    }
+    @media (max-width: 575.98px) {
+        .ct-galsec { padding: 36px 0 !important; }
+        .ct-galsec .ct-head { margin-bottom: 20px !important; }
+        .ct-galsec .ct-gallery {
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 10px !important;
+        }
+        .ct-galsec .ct-gallery__item {
+            border-radius: 10px !important;
+            aspect-ratio: 1 / 1 !important;
+        }
+    }
+</style>
+<section class="ct-why ct-galsec">
     <div class="container-fluid">
         <div class="ct-head">
-            <span class="ct-tag">Plan your visit</span>
-            <h2 class="ct-title">Weekly <em>doctor schedule</em></h2>
-            <p class="ct-text">See which doctors are available on each day. Please call to confirm before travelling.</p>
+            <span class="ct-tag">Gallery</span>
+            <h2 class="ct-title">A look inside our <em>{{ $center['name'] }}</em> center</h2>
         </div>
-
-        <div class="ct-sched">
-            @foreach ($week as $day)
-                @php $on = collect($center['doctors'])->filter(fn ($d) => in_array($day, $d['days'])); @endphp
-                <div class="ct-sched__row {{ $on->isEmpty() ? 'ct-sched__row--off' : '' }}">
-                    <div class="ct-sched__day">
-                        <strong>{{ $full[$day] }}</strong>
-                        <span>{{ $on->count() }} {{ \Illuminate\Support\Str::plural('doctor', $on->count()) }}</span>
-                    </div>
-                    <div class="ct-sched__docs">
-                        @forelse ($on as $d)
-                            <div class="ct-sdoc">
-                                <img src="{{ $d['img'] }}" alt="{{ $d['name'] }}" loading="lazy">
-                                <div>
-                                    <strong>{{ $d['name'] }}</strong>
-                                    <span>{{ $d['speciality'] }}</span>
-                                    <small><i class="fa-regular fa-clock"></i> {{ $d['time'] }}</small>
-                                </div>
-                            </div>
-                        @empty
-                            <span class="ct-sched__none">General eye check-up &amp; optometry only</span>
-                        @endforelse
-                    </div>
-                    <a href="javascript:void(0)" class="ct-sched__book showBookAppointment">Book <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
+        <div class="ct-gallery">
+            @foreach ($center['gallery'] as $g)
+                <figure class="ct-gallery__item"><img src="{{ $g }}" alt="Shubhanu Eye Hospital {{ $center['name'] }}" loading="lazy"></figure>
             @endforeach
         </div>
     </div>
 </section>
 
-<section class="ct-why">
-    <div class="container-fluid">
-        <div class="row align-items-center g-5">
-            <div class="col-lg-6">
-                <span class="ct-tag">Why choose us</span>
-                <h2 class="ct-title">Hospital-grade care, <em>local convenience</em></h2>
-                <p class="ct-text">The {{ $center['name'] }} center is directly connected to our main hospital, so your records, doctors and treatment plan stay with you wherever you go.</p>
-                <div class="ct-whygrid">
-                    @foreach ($center['why'] as $w)
-                        <div class="ct-whyitem">
-                            <span><i class="fa-solid {{ $w[0] }}"></i></span>
-                            <h3>{{ $w[1] }}</h3>
-                            <p>{{ $w[2] }}</p>
-                        </div>
-                    @endforeach
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="ct-gallery">
-                    @foreach ($center['gallery'] as $g)
-                        <figure class="ct-gallery__item"><img src="{{ $g }}" alt="Shubhanu Eye Hospital {{ $center['name'] }}" loading="lazy"></figure>
-                    @endforeach
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+<div class="ctlb" id="ctLightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer">
+    <button type="button" class="ctlb__btn ctlb__close" aria-label="Close">&times;</button>
+    <button type="button" class="ctlb__btn ctlb__prev" aria-label="Previous image">&#10094;</button>
+    <img class="ctlb__img" src="" alt="">
+    <button type="button" class="ctlb__btn ctlb__next" aria-label="Next image">&#10095;</button>
+    <div class="ctlb__count"></div>
+</div>
+<script>
+(function () {
+    var gallery = document.querySelector('.ct-galsec .ct-gallery');
+    var lb = document.getElementById('ctLightbox');
+    if (!gallery || !lb) return;
+
+    var imgs = Array.prototype.slice.call(gallery.querySelectorAll('.ct-gallery__item img'));
+    var view = lb.querySelector('.ctlb__img');
+    var count = lb.querySelector('.ctlb__count');
+    var idx = 0, startX = null;
+
+    function show(i) {
+        idx = (i + imgs.length) % imgs.length;
+        view.src = imgs[idx].currentSrc || imgs[idx].src;
+        view.alt = imgs[idx].alt || '';
+        count.textContent = (idx + 1) + ' / ' + imgs.length;
+    }
+    function open(i) {
+        show(i);
+        lb.classList.add('is-open');
+        document.body.classList.add('ctlb-lock');
+    }
+    function close() {
+        lb.classList.remove('is-open');
+        document.body.classList.remove('ctlb-lock');
+        view.src = '';
+    }
+
+    // Capture phase: our popup opens and any older popup script is skipped (no double popup)
+    gallery.addEventListener('click', function (e) {
+        var item = e.target.closest('.ct-gallery__item');
+        if (!item) return;
+        e.preventDefault();
+        e.stopPropagation();
+        var img = item.querySelector('img');
+        open(imgs.indexOf(img));
+    }, true);
+
+    lb.querySelector('.ctlb__close').addEventListener('click', close);
+    lb.querySelector('.ctlb__prev').addEventListener('click', function (e) { e.stopPropagation(); show(idx - 1); });
+    lb.querySelector('.ctlb__next').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
+    lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+
+    document.addEventListener('keydown', function (e) {
+        if (!lb.classList.contains('is-open')) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') show(idx - 1);
+        else if (e.key === 'ArrowRight') show(idx + 1);
+    });
+
+    // Swipe on mobile
+    lb.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', function (e) {
+        if (startX === null) return;
+        var dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) show(dx < 0 ? idx + 1 : idx - 1);
+        startX = null;
+    }, { passive: true });
+})();
+</script>
 
 <section class="ct-reach">
     <div class="container-fluid">
