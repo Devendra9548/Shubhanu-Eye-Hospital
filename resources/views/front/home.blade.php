@@ -16,13 +16,25 @@
 <meta property="og:image:type" content="image/webp" />
 <link rel="canonical" href="https://shubhanueyehospital.com" />
 <link rel="preload" as="image" href="/assets/logo-icon.png" fetchpriority="high">
+<style>
+    .zbg-blog-section .zbg-read {
+        display: inline-block;
+        color: #25708D;
+        font-weight: 600;
+        text-decoration: none;
+        transition: transform .3s ease;
+    }
+    .zbg-blog-section .zbg-read:hover {
+        color: #174c61;
+        transform: translateX(5px);
+    }
+</style>
 @endsection
 @section('customcss')
 <link rel="stylesheet" href="/assets/front/css/home.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
-{{-- FIX: yahan se slick.min.js (jsdelivr) hata diya, kyunki wo jQuery se pehle load ho raha tha. Neeche jQuery ke baad slick load hota hai. --}}
 <style>
 
     html.sp-lock,
@@ -176,8 +188,7 @@
       #sp .sp-ray { opacity: 1; transform: none; }
     }
 
-    /* ---------- SHUBHANU PRELOADER CSS END ---------- */
-  </style>
+</style>
 @endsection
 @section('body')
 
@@ -908,10 +919,9 @@ $instagram=[
     </div>
 </section>
 
-
+@if($homeBlogs->count())
 <section class="mb-5 zbg-blog-section py-5">
     <div class="container py-5">
-
         <div class="row">
             <div class="col-12 text-center mb-5">
                 <h2 class="zbg-blog-title">From Our Blog</h2>
@@ -919,152 +929,35 @@ $instagram=[
         </div>
 
         <div class="row g-5">
-            <div class="mt-3 col-12 col-lg-6">
+            @foreach($homeBlogs as $item)
+            <div class="col-12 col-lg-6">
                 <div class="zbg-blog-item">
-
                     <div class="zbg-blog-thumb">
-                        <a href="javascript:void(0)">
-                            <img src="https://images.unsplash.com/photo-1588776814546-daab30f310ce?w=800"
-                                alt="shubhanu eye hospital icon">
+                        <a href="{{ url('/blog/'.$item->slug) }}">
+                            <img src="/blogs/{{ $item->file }}" alt="{{ $item->title }}" loading="lazy">
                         </a>
                     </div>
-
                     <div class="zbg-blog-content">
-
                         <h3 class="zbg-blog-post-title">
-                            <a href="javascript:void(0)">
-                                Should You Be Worried About Microplastics in Your Food?
-                            </a>
+                            <a href="{{ url('/blog/'.$item->slug) }}">{{ \Illuminate\Support\Str::limit($item->title, 65) }}</a>
                         </h3>
-
                         <div class="zbg-blog-meta">
-                            <span>John Doe</span>
-                            <span class="zbg-blog-dot">•</span>
-                            <span>10 Jan, 2019</span>
+                        <span>{{ \Carbon\Carbon::parse($item->created_at)->format('d M, Y') }}</span>
                         </div>
-
-                        <p>
-                            Plastic — it's in the air, sea and probably your body.
-                            Find out what microplastics are doing to your health,
-                            Find out what microplastics are doing to your health
-                        </p>
-
+                        <p>{{ \Illuminate\Support\Str::limit(strip_tags($item->shortdesc), 110) }}</p>
+                        <a href="{{ url('/blog/'.$item->slug) }}" class="zbg-read">Read More &rarr;</a>
                     </div>
-
                 </div>
             </div>
-
-            <div class="mt-md-3 col-12 col-lg-6">
-                <div class="zbg-blog-item">
-
-                    <div class="zbg-blog-thumb">
-                        <a href="javascript:void(0)">
-                            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800"
-                                alt="shubhanu eye hospital icon">
-                        </a>
-                    </div>
-
-                    <div class="zbg-blog-content">
-
-                        <h3 class="zbg-blog-post-title">
-                            <a href="javascript:void(0)">
-                                What to Expect During and After a Breast Biopsy
-                            </a>
-                        </h3>
-
-                        <div class="zbg-blog-meta">
-                            <span>William Petro</span>
-                            <span class="zbg-blog-dot">•</span>
-                            <span>03 Feb, 2019</span>
-                        </div>
-
-                        <p>
-                            We interview Dr Lim Siew Kuan to understand what to
-                            expect before, during and after a breast biopsy,
-                            expect before, during and after a breast biopsy.
-                        </p>
-
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Blog Item -->
-            <div class="col-lg-6">
-                <div class="zbg-blog-item">
-
-                    <div class="zbg-blog-thumb">
-                        <a href="javascript:void(0)">
-                            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=800"
-                                alt="shubhanu eye hospital icon">
-                        </a>
-                    </div>
-
-                    <div class="zbg-blog-content">
-
-                        <h3 class="zbg-blog-post-title">
-                            <a href="javascript:void(0)">
-                                How Heart Attack Signs Differ in Men & Women
-                            </a>
-                        </h3>
-
-                        <div class="zbg-blog-meta">
-                            <span>Sultan Sentu</span>
-                            <span class="zbg-blog-dot">•</span>
-                            <span>05 Mar, 2019</span>
-                        </div>
-
-                        <p>
-                            Is there gender equality in heart attacks?
-                            Here's what you need to know about the warning signs,
-                            expect before, during and after a breast biopsy,
-                        </p>
-
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Blog Item -->
-            <div class="col-lg-6">
-                <div class="zbg-blog-item">
-
-                    <div class="zbg-blog-thumb">
-                        <a href="javascript:void(0)">
-                            <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?w=800"
-                                alt="shubhanu eye hospital icon">
-                        </a>
-                    </div>
-
-                    <div class="zbg-blog-content">
-
-                        <h3 class="zbg-blog-post-title">
-                            <a href="javascript:void(0)">
-                                Prenatal Infections and How to Avoid Them
-                            </a>
-                        </h3>
-
-                        <div class="zbg-blog-meta">
-                            <span>Marry Com</span>
-                            <span class="zbg-blog-dot">•</span>
-                            <span>29 Jun, 2019</span>
-                        </div>
-
-                        <p>
-                            Prenatal infections can interfere with the health of
-                            both you and your baby, so it's important to take
-                            steps to prevent them,expect before, during and after a breast biopsy,
-                        </p>
-
-                    </div>
-
-                </div>
-            </div>
-
+            @endforeach
         </div>
 
+        <div class="text-center mt-5">
+            <a href="{{ url('/blog') }}" class="globalbtn">View All Blogs</a>
+        </div>
     </div>
 </section>
+@endif
 
 <?php 
 $toptestimonials = [
@@ -1821,9 +1714,3 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 </script>
 @endsection
-
-
-
-
-
-

@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\backendController;
 use App\Http\Controllers\frontendController;
 use App\Http\Controllers\InstagramController;
+use App\Http\Controllers\EyeCareBookingController;
 use App\Livewire\Back\Dashboard;
 use App\Livewire\Back\Blogs;
 use App\Livewire\Back\BlogCategory;
@@ -16,6 +17,7 @@ use Carbon\Carbon;
 
 Route::get('/', [frontendController::class, 'home'])->name('home');
 Route::get('about', [frontendController::class, 'about'])->name('about');
+Route::get('book-eye-specialist-consultation', [frontendController::class, 'EyeCare'])->name('EyeCare');
 Route::get('contact-us', [frontendController::class, 'contact'])->name('contact');
 Route::get('career', [frontendController::class, 'career'])->name('career');
 Route::post('career', [frontendController::class, 'submitcareer']);
@@ -32,6 +34,17 @@ Route::get('thank-you', [frontendController::class, 'thankyou'])->name('thankyou
 Route::get('terms-and-conditions', [frontendController::class, 'termsConditions'])->name('termsConditions');
 Route::get('blog', [frontendController::class, 'blogs'])->name('blogs');
 Route::get('blog/{slug}', [frontendController::class, 'singleblog'])->name('singleblog');
+
+Route::post('/eye-care-booking', [EyeCareBookingController::class, 'store'])
+    ->middleware('throttle:5,1')
+    ->name('eyecare.book');
+
+Route::get('/ophthalmologist/{slug}', function (string $slug) {
+    $pages = config('ophthalmology');
+    abort_unless(isset($pages[$slug]), 404);
+    return view('front.ophthalmology', ['page' => $pages[$slug], 'slug' => $slug, 'pages' => $pages]);
+});
+
 Route::get('/sitemap.xml', function () {
     $blogs = Blog::where('status', 1)->latest()->get();
 

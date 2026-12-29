@@ -27,16 +27,8 @@ use App\Mail\CareerMail;
 class frontendController extends Controller
 {
     function home(){
-        $homepage = HomePage::all();
-        $pageseo = PageSeo::where('pagename', 'Home')->get();
-        $homepageseo = PageSeo::where('pagename', 'Home')->get();
-        $gseo = GlobalSeo::find(1);
-        $blogs = DB::table('blogs as b')
-        ->select('b.id', 'b.title', 'bc.bcname', 'b.description', 'b.file', 'b.slug', 'bc.bcslug')
-        ->join('blogs_categories as bc', 'b.category', '=', 'bc.id')
-        ->orderBy('b.id', 'desc')
-        ->get();
-        return view('front.home', ['pageseo'=>$pageseo,'gseo'=>$gseo,'homepageseo'=>$homepageseo,'blogs'=>$blogs, 'homepage'=>$homepage]);
+        $homeBlogs = Blog::where('status', 1)->latest()->take(4)->get();
+        return view('front.home', compact('homeBlogs')); 
     }
 
     function about(){
@@ -128,6 +120,12 @@ class frontendController extends Controller
         $homepageseo = PageSeo::where('pagename', 'our-center-almora')->get();
         $gseo = GlobalSeo::find(1);
         return view('front.our-center-almora', ['pageseo'=>$pageseo,'gseo'=>$gseo,'homepageseo'=>$homepageseo]);
+    }
+    function EyeCare(){
+        $pageseo = PageSeo::where('pagename', 'eye-care')->get();
+        $homepageseo = PageSeo::where('pagename', 'eye-care')->get();
+        $gseo = GlobalSeo::find(1);
+        return view('front.eye-care', ['pageseo'=>$pageseo,'gseo'=>$gseo,'homepageseo'=>$homepageseo]);
     }
 
     function thankyou(){

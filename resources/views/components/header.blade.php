@@ -67,21 +67,23 @@
                             <li><a href="{{route('about')}}"
                                     class="{{ request()->routeIs('about') ? 'active' : '' }}">About
                                     Us</a></li>
-                            <li class="p-menu" id="pmenu"><a href="javascript:void(0)"
-                                    class="menu-toggle">Ophthalmologist
-                                    <i id="uparrow" class="fa-solid fa-chevron-down darrow"
-                                        style="font-size:12px"></i></a>
+                            <li class="p-menu" id="pmenu">
+                                <a href="javascript:void(0)" class="menu-toggle">Ophthalmologist
+                                    <i id="uparrow" class="fa-solid fa-chevron-down darrow" style="font-size:12px"></i>
+                                </a>
                                 <div class="submenu sub-p-1" id="submenu">
                                     <ul class="m-0 p-0" style="list-style:none">
-                                        <li><a href="javascript:void(0)">Retinal Surgery & Injection</a></li>
-                                        <li><a href="javascript:void(0)">Lid Surgery</a></li>
-                                        <li><a href="javascript:void(0)">Orbital Surgery</a></li>
-                                        <li><a href="javascript:void(0)">Eye Tumors</a></li>
-                                        <li><a href="javascript:void(0)">Treatment Of Watering Eyes</a></li>
-                                        <li><a href="javascript:void(0)">Ocular Emergencies</a></li>
-                                        <li><a href="javascript:void(0)">Neuro-Ophthalmology</a></li>
-                                        <li><a href="javascript:void(0)">Artificial / Prosthetic Eyes</a></li>
-                                        <li><a href="javascript:void(0)">Thyroid Eye Disease</a></li>
+                                        <li><a href="/ophthalmologist/retinal-surgery-injection">Retinal Surgery &amp;
+                                                Injection</a></li>
+                                        <li><a href="/ophthalmologist/lid-surgery">Lid Surgery</a></li>
+                                        <li><a href="/ophthalmologist/orbital-surgery">Orbital Surgery</a></li>
+                                        <li><a href="/ophthalmologist/eye-tumors">Eye Tumors</a></li>
+                                        <li><a href="/ophthalmologist/watering-eyes">Treatment Of Watering Eyes</a></li>
+                                        <li><a href="/ophthalmologist/ocular-emergencies">Ocular Emergencies</a></li>
+                                        <li><a href="/ophthalmologist/neuro-ophthalmology">Neuro-Ophthalmology</a></li>
+                                        <li><a href="/ophthalmologist/prosthetic-eyes">Artificial / Prosthetic Eyes</a>
+                                        </li>
+                                        <li><a href="/ophthalmologist/thyroid-eye-disease">Thyroid Eye Disease</a></li>
                                     </ul>
                                 </div>
                             </li>
@@ -97,8 +99,11 @@
                                 </div>
                             </li>
                             <li><a href="{{route('doctors')}}" class="">Our Doctors</a></li>
-                            <li><a href="{{route('contact')}}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact Us</a></li>
-                            <li class="mb-book-an-appointment"><a href="javascript:void(0)" id="showBookAppointment" class="globalbtn showBookAppointment"><i class="fa-regular fa-calendar-days me-2"></i> Book an Appointment</a></li>
+                            <li><a href="{{route('contact')}}"
+                                    class="{{ request()->routeIs('contact') ? 'active' : '' }}">Contact Us</a></li>
+                            <li class="mb-book-an-appointment"><a href="javascript:void(0)" id="showBookAppointment"
+                                    class="globalbtn showBookAppointment"><i
+                                        class="fa-regular fa-calendar-days me-2"></i> Book an Appointment</a></li>
                         </ul>
 
                     </nav>
@@ -109,7 +114,8 @@
                     </div>
                 </div>
                 <div class="right-side">
-                    <a href="javascript:void(0)" id="showBookAppointment" class="globalbtn showBookAppointment"><i class="fa-regular fa-calendar-days me-2"></i> Book an Appointment</a>
+                    <a href="javascript:void(0)" id="showBookAppointment" class="globalbtn showBookAppointment"><i
+                            class="fa-regular fa-calendar-days me-2"></i> Book an Appointment</a>
                 </div>
             </div>
         </div>
